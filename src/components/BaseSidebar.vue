@@ -1,7 +1,7 @@
 <template>
   <aside
     class="w-64 h-screen bg-white shadow-xl border-r flex flex-col fixed left-0 top-0
-      transition-all duration-300 z-40"
+      transition-all duration-300 z-50"
   >
     <div class="px-6 py-6 flex items-center space-x-3">
       <div

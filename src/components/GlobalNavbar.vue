@@ -28,6 +28,26 @@
         </router-link>
       </li>
 
+      <!-- ESPACE ELEVEUR -->
+      <li v-if="role === 'eleveur'">
+        <router-link
+          to="/eleveur/dashboard"
+          :class="[linkColor, 'duration-300']"
+        >
+          Espace Éleveur
+        </router-link>
+      </li>
+
+      <!-- ESPACE ADMIN -->
+      <li v-if="role === 'admin'">
+        <router-link
+          to="/admin/dashboard"
+          :class="[linkColor, 'duration-300']"
+        >
+          Dashboard Admin
+        </router-link>
+      </li>
+
       <!-- ESPACE PAYSAN -->
       <li v-if="role === 'paysan'">
         <router-link

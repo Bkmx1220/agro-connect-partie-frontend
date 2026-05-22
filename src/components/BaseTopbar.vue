@@ -1,7 +1,7 @@
 <template>
   <header
     class="fixed left-64 right-0 top-0 h-16 bg-white shadow-sm border-b
-           flex items-center justify-between px-6 z-30"
+           flex items-center justify-between px-6 z-50"
   >
     <div class="font-semibold text-gray-700 text-lg">
       {{ pageTitle }}

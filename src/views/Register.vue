@@ -18,6 +18,7 @@
           <option disabled value="">Choisir un rôle</option>
           <option value="paysan">Paysan</option>
           <option value="expert">Expert</option>
+          <option value="eleveur">Éleveur</option>
         </select>
 
         <input v-model="form.phone" type="text" placeholder="Téléphone" />

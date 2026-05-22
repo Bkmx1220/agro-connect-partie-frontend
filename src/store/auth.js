@@ -15,20 +15,20 @@ export const useAuthStore = defineStore("auth", {
 
   actions: {
     // =====================================================
-    // 🔐 LOGIN JWT
+    // LOGIN JWT
     // =====================================================
     async login(credentials) {
       try {
         const res = await api.post("/auth/login/", credentials)
 
-        // 🔐 TOKENS
+        //  TOKENS
         this.access = res.data.access
         this.refresh = res.data.refresh
 
         localStorage.setItem("access_token", this.access)
         localStorage.setItem("refresh_token", this.refresh)
 
-        // 👤 USER
+        // USER
         this.user = res.data.user
         localStorage.setItem("user", JSON.stringify(this.user))
 
@@ -40,7 +40,20 @@ export const useAuthStore = defineStore("auth", {
         throw error.response?.data || error
       }
     },
+    
+// =====================================================
+// 📝 REGISTER
+// =====================================================
+async register(data) {
+  try {
+    const res = await api.post("/auth/register/", data)
 
+    return res.data
+  } catch (error) {
+    console.error("Erreur inscription:", error.response?.data)
+    throw error.response?.data || error
+  }
+},
     // =====================================================
     // 🔓 LOGOUT
     // =====================================================
