@@ -34,7 +34,7 @@ import EleveurConsultation from "../views/eleveur/EleveurConsultation.vue";
 import EleveurMessage from "../views/eleveur/EleveurMessage.vue";
 import EleveurProfil from "../views/eleveur/EleveurProfil.vue";
 import EleveurLayout from "../layouts/EleveurLayout.vue";
-import EleveurExperts from "../views/eleveur/EleveurExperts.vue"
+import EleveurExperts from "../views/eleveur/EleveurExperts.vue";
 
 // ✅ ADMIN VIEWS
 import AdminDashboard from "../views/admin/AdminDashboard.vue";
@@ -58,8 +58,6 @@ const routes = [
   { path: "/reset-password", component: ResetPassword },
   { path: "/waiting", component: Waiting },
   { path: "/contact", component: Contact },
-  {path: "/paysan/modules", component: PaysanModules},
-
 
   // ----- EXPERT -----
   {
@@ -88,8 +86,8 @@ const routes = [
       { path: "consultations", component: PaysanConsultations },
       { path: "messages", component: PaysanMessages },
       { path: "profil", component: PaysanProfil },
-      { path: "modules", component: ExpertModules },
-      { path: "modules", component: ModulesList },
+      { path: "modules", component: PaysanModules },
+      { path: "modules-list", component: ModulesList },
     ],
   },
 
